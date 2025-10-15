@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Renuterra - Digital Twin Dashboard</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --color-primary: #0b2b51;
+            --color-secondary: #3ba935;
+            --text-light: #f9fafb;
+            --text-medium-dark-bg: #d1d5db;
+            --text-medium: #6b7280;
+            --text-dark: #1f2937;
+            --bg-main: #0b2b51; /* Dark Blue background */
+            --bg-card: #ffffff;
+        }
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: var(--bg-main);
+            color: var(--text-light); /* Default text color is now light */
+        }
+        .dashboard-card {
+            background-color: var(--bg-card);
+            border: 1px solid #e5e7eb;
+            border-radius: 0.75rem;
+            padding: 2rem;
+            transition: all 0.2s ease-in-out;
+            display: flex;
+            flex-direction: column;
+            height: 100%;
+            box-shadow: 0 1px 3px 0 rgba(0,0,0,0.1), 0 1px 2px -1px rgba(0,0,0,0.1);
+        }
+        .dashboard-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1), 0 4px 6px -4px rgba(0,0,0,0.1);
+        }
+        .card-icon {
+            width: 3rem;
+            height: 3rem;
+            margin-bottom: 1rem;
+            color: var(--color-secondary);
+        }
+        .card-title {
+            font-size: 1.25rem;
+            font-weight: 600;
+            color: var(--text-dark); /* Card text remains dark */
+        }
+        .card-description {
+            font-size: 0.9rem;
+            color: var(--text-medium); /* Card text remains medium */
+            flex-grow: 1; 
+            margin-top: 0.75rem;
+        }
+        .card-cta {
+            margin-top: 1.5rem;
+            font-weight: 600;
+            color: var(--color-secondary);
+            display: inline-flex;
+            align-items: center;
+        }
+        .card-cta svg {
+            width: 1rem;
+            height: 1rem;
+            margin-left: 0.25rem;
+            transition: transform 0.2s ease-in-out;
+        }
+        .dashboard-card:hover .card-cta svg {
+            transform: translateX(3px);
+        }
+        .header-title {
+            color: var(--text-light); /* Header text is light */
+        }
+        .header-subtitle {
+            color: var(--text-medium-dark-bg); /* Header subtitle is light medium */
+        }
+    </style>
+</head>
+<body class="p-4 md:p-8">
+    <div class="max-w-screen-xl mx-auto space-y-12">
+        <header class="text-center">
+            <h1 class="text-4xl md:text-5xl font-bold header-title">Renuterra Digital Twin</h1>
+            <p class="text-lg header-subtitle mt-2">Operational excellence through data-driven simulation.</p>
+        </header>
+
+        <main>
+            <div class="max-w-2xl mx-auto space-y-8">
+                
+                <!-- Single Route Analysis Card -->
+                <a href="https://semihalbyrk.github.io/digital_twin_renuterra_single_route/" target="_blank" class="block">
+                    <div class="dashboard-card">
+                        <svg class="card-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                           <path stroke-linecap="round" stroke-linejoin="round" d="M8.25 18.75a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h6m-9 0H3.375a1.125 1.125 0 01-1.125-1.125V14.25m17.25 4.5a1.5 1.5 0 01-3 0m3 0a1.5 1.5 0 00-3 0m3 0h1.125c.621 0 1.125-.504 1.125-1.125V14.25m-17.25 4.5v-1.875a3.375 3.375 0 013.375-3.375h9.75a3.375 3.375 0 013.375 3.375v1.875m-17.25 4.5h15M6.375 6.375h11.25L21 12.75v-6a1.125 1.125 0 00-1.125-1.125H4.125A1.125 1.125 0 003 6.75v6.002L6.375 6.375z" />
+                        </svg>
+                        <h2 class="card-title">Single Route Analysis</h2>
+                        <p class="card-description">Analyze the performance, cost, and efficiency of a single planned route against simulated real-world conditions.</p>
+                        <div class="card-cta">
+                            <span>Launch Analysis</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Route Shift Analysis Card -->
+                <a href="https://semihalbyrk.github.io/digital_twin_renuterra_route_shift/" target="_blank" class="block">
+                    <div class="dashboard-card">
+                        <svg class="card-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                           <path stroke-linecap="round" stroke-linejoin="round" d="M7.5 21L3 16.5m0 0L7.5 12M3 16.5h13.5m0-13.5L21 7.5m0 0L16.5 12M21 7.5H7.5" />
+                        </svg>
+                        <h2 class="card-title">Route Shift Analysis</h2>
+                        <p class="card-description">Compare two different scenarios for the same route, such as a morning vs. an evening shift, to understand the impact on KPIs.</p>
+                         <div class="card-cta">
+                            <span>Launch Analysis</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+                        </div>
+                    </div>
+                </a>
+
+                <!-- Route-Task Assignment Analysis Card -->
+                 <a href="https://semihalbyrk.github.io/digital_twin_renuterra_route_task_assignment/" target="_blank" class="block">
+                    <div class="dashboard-card">
+                         <svg class="card-icon" xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                           <path stroke-linecap="round" stroke-linejoin="round" d="M9 4.5v15m6-15v15m-10.875 0h15.75c.621 0 1.125-.504 1.125-1.125V5.625c0-.621-.504-1.125-1.125-1.125H4.125a1.125 1.125 0 00-1.125 1.125v12.75c0 .621.504 1.125 1.125 1.125z" />
+                        </svg>
+                        <h2 class="card-title">Route-Task Assignment Analysis</h2>
+                        <p class="card-description">Optimize task assignments across multiple routes to improve overall operational balance and resource utilization.</p>
+                         <div class="card-cta">
+                            <span>Launch Analysis</span>
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="2" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" d="M17 8l4 4m0 0l-4 4m4-4H3" /></svg>
+                        </div>
+                    </div>
+                </a>
+
+            </div>
+        </main>
+    </div>
+</body>
+</html>
+
